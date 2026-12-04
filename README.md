@@ -29,7 +29,7 @@ FindIt acts as an intermediary platform between people who have lost objects and
 
 ## 6. Discover the App Interfaces
 
-Want to see what FindIt looks like? The report presents every screen of the app with screenshots: authentication, home, announcements, posting, matching, messaging, and profile.
+The report presents every screen of the app with screenshots: authentication, home, announcements, posting, matching, messaging, and profile.
 
 - 📄 [**View the report (PDF)**](docs/findIt_En.pdf)
 - 📄 [Version française (PDF)](docs/findIt_Fr.pdf)
